@@ -1,7 +1,24 @@
-# ADMB and TMB Developers Workshop 2016
-# Seattle, Washington, USA
-# June 20 - 24 2016
+### ADMB and TMB Developers Workshop 2016
 
-Description
+_Seattle, Washington, USA_
 
-Agenda
+_June 20 - 24 2016_
+
+
+
+### Agenda
+---
+### Schedule
+---
+Monday
+
+Tuesday
+
+Wednesday
+
+Thursday
+
+Friday
+
+### Participants
+---
