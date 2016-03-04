@@ -61,6 +61,6 @@ It's not clear how much of the greater speeds of running in linux are due to the
 
 [1]: http://www.admb-project.org/images/testing_memory_inputs_summary.jpg
 [2]: file:///C:/admb/tests/memtest/testing_memory_inputs_summary.jpg
-[3]: ADMBmemoryTest.pdf
-[4]: testing_memory_inputs_functions.html
+[3]: ./ADMBmemoryTest.pdf
+[4]: ./testing_memory_inputs_functions.md
 [5]: http://nft.nefsc.noaa.gov/Download.html
