@@ -16,13 +16,10 @@ How to contribute documentation, including guidelines for improving the function
 
 [Buildbot and Google Code][5]
 
-Document Actions
 
-* [RSS feed][6]
 
 [1]: contribute-documentation/documenting-admb-code.html
 [2]: contribute-documentation/functions.html
 [3]: contribute-documentation/plone.html
 [4]: contribute-documentation/faq.html
 [5]: contribute-documentation/buildbot-google.html
-[6]: contribute-documentation/RSS ""

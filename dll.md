@@ -16,9 +16,7 @@ Ongoing effort to make DLL compilation a standard option in ADMB (Aaron, Allan, 
 [DLL compilation for VS with an R access example][7]
 :  DLL compilation for the Windows VS compiler is now working. Enter the following command at the command line in the directory in which you save these files: admb - d simple. Open the R gui in the same directory and issue this command: source("simple.r"). Then look at the ouput object: xx
 
-Document Actions
 
-* [RSS feed][8]
 
 [1]: dll/2012-03-26-email.html
 [2]: dll/success-arni.html
@@ -27,4 +25,3 @@ Document Actions
 [5]: dll/simpdll.tpl/view.html
 [6]: dll/example-compilng-dll-using-ms-visual-c/view.html
 [7]: dll/dll-compilation-for-vs-with-an-r-access-example.html
-[8]: dll/RSS ""

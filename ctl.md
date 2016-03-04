@@ -13,12 +13,9 @@ Documentation of the LUP vector, an improvement in ADMB (rev1509, 2014-01-15) th
 
 [readme][4]
 
-Document Actions
 
-* [RSS feed][5]
 
 [1]: ctl/example.html
 [2]: ctl/pella.html
 [3]: ctl/pella2.html
 [4]: ctl/readme.html
-[5]: ctl/RSS ""

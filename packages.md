@@ -14,9 +14,7 @@ User-contributed packages containing ADMB functions
 [Current package development][6]
 :  ecolib, qfclib, statslib
 
-Document Actions
 
-* [RSS feed][7]
 
 [1]: packages/dnorm.html
 [2]: http://www.admb-project.org/cpp.png
@@ -24,4 +22,3 @@ Document Actions
 [4]: http://www.admb-project.org/pdf.png
 [5]: packages/instructions.pdf/view.html
 [6]: http://admb-project.org/svn/trunk/contrib/
-[7]: packages/RSS ""

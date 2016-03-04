@@ -39,9 +39,7 @@ Please contact developers@admb-project.org if you are interested in actively par
 [ADMB Release Procedure ][17]
 [Source Code Directory Tree ][18]
 
-Document Actions
 
-* [RSS feed][19]
 
 [1]: https://github.com/admb-project/admb
 [2]: core-team.html
@@ -61,4 +59,3 @@ Document Actions
 [16]: coding-standards.html
 [17]: release-procedure.html
 [18]: source-tree.html
-[19]: RSS ""

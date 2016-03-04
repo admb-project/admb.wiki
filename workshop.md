@@ -15,13 +15,10 @@
 [Reykjavik, 2013][5]
 :  ADMB Developers' Workshop, Hafro, 18-22 Sep 2013
 
-Document Actions
 
-* [RSS feed][6]
 
 [1]: workshop/la-jolla-2010.html
 [2]: workshop/santa-barbara-2011.html
 [3]: workshop/honolulu-2012.html
 [4]: workshop/seattle-2013.html
 [5]: workshop/reykjavik-2013.html
-[6]: workshop/RSS ""
