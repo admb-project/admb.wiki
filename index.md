@@ -42,20 +42,20 @@ Please contact developers@admb-project.org if you are interested in actively par
 
 
 [1]: https://github.com/admb-project/admb
-[2]: core-team.html
-[3]: developers-mailing-list.html
-[4]: workshop.html
-[5]: benchmarks.html
-[6]: contribute-documentation.html
-[7]: ctl.html
-[8]: packages.html
-[9]: dll.html
-[10]: packaging.html
-[11]: mcmc.html
-[12]: parallel.html
-[13]: tmb.html
-[14]: windows.html
-[15]: beer-points.html
-[16]: coding-standards.html
-[17]: release-procedure.html
-[18]: source-tree.html
+[2]: core-team.md
+[3]: developers-mailing-list.md
+[4]: workshop.md
+[5]: benchmarks.md
+[6]: contribute-documentation.md
+[7]: ctl.md
+[8]: packages.md
+[9]: dll.md
+[10]: packaging.md
+[11]: mcmc.md
+[12]: parallel.md
+[13]: tmb.md
+[14]: windows.md
+[15]: beer-points.md
+[16]: coding-standards.md
+[17]: release-procedure.md
+[18]: source-tree.md

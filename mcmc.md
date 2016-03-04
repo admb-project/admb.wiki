@@ -14,6 +14,6 @@ Ongoing development towards MCMC improvements
 
 
 [1]: http://www.admb-project.org/pdf.png
-[2]: mcmc/presentation-on-mcmc-options/view.html
-[3]: mcmc/updating-the-mcmc-documentation.html
-[4]: mcmc/mcmc-guide-for-admb/view.html
+[2]: mcmc/presentation-on-mcmc-options.md
+[3]: mcmc/updating-the-mcmc-documentation.md
+[4]: mcmc/mcmc-guide-for-admb.md

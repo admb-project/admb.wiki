@@ -22,3 +22,5 @@ Document Actions
 [3]: http://www.admb-project.org/pdf.png
 [4]: benchmarks/ADMBmemoryTest.pdf/view.html
 [5]: benchmarks/compilers.html
+.md
+

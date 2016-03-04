@@ -59,8 +59,8 @@ These speed tests were conducted on a Lenovo Z61t laptop with dual boot for eith
   
 It's not clear how much of the greater speeds of running in linux are due to the qualities of linux as opposed to the 64 bit vs 32 bit operating systems. A previous, poorly recorded comparison between linux32 and linux64 on this same computer showed the 64 bit faster, but by a smaller margin, indicating that both factors likely play a role in the observed difference noted above, which is consistent with the observations Arni made previously.
 
-[1]: http://www.admb-project.org/images/testing_memory_inputs_summary.jpg "testing_memory_inputs_summary.jpg"
+[1]: http://www.admb-project.org/images/testing_memory_inputs_summary.jpg
 [2]: file:///C:/admb/tests/memtest/testing_memory_inputs_summary.jpg
-[3]: ADMBmemoryTest.pdf "ADMB memory test"
-[4]: testing_memory_inputs_functions.html "testing_memory_inputs_functions.R"
+[3]: ADMBmemoryTest.pdf
+[4]: testing_memory_inputs_functions.html
 [5]: http://nft.nefsc.noaa.gov/Download.html

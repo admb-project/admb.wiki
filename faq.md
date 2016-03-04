@@ -34,7 +34,7 @@ Thank you.
 [3]: http://www.admb-project.org/developers/contribute-documentation/faq
 [4]: http://www.admb-project.org/news/faq
 [5]: http://www.admb-project.org/application.png
-[6]: http://www.admb-project.org/developers/contribute-documentation/faq/toc4faq.R/view
+[6]: http://www.admb-project.org/developers/contribute-documentation/faq/toc4faq.R
 [7]: http://www.admb-project.org/developers/contribute-documentation/faq/faqediting
 [8]: http://www.admb-project.org/users/users-mailing-list
 [9]: http://www.admb-project.org/documentation/faq

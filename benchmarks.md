@@ -8,7 +8,7 @@ Performance of different compilers and optimization software
 [Optimization software][2]
 :  ADMB, R, BUGS, etc.
 
-![File PDF document][3] [ADMB memory test][4]
+[ADMB memory test][4]
 :  Write-up of some tests conducted by Ian Taylor and Allan Hicks on memory use, run time, and temporary file sizes. For background, see "Compilers" page.
 
 [Compilers][5]
@@ -16,8 +16,7 @@ Performance of different compilers and optimization software
 
 
 
-[1]: benchmarks/benchmark-tools.html
-[2]: benchmarks/optimization.html
-[3]: http://www.admb-project.org/pdf.png
-[4]: benchmarks/ADMBmemoryTest.pdf/view.html
-[5]: benchmarks/compilers.html
+[1]: benchmarks/benchmark-tools.md
+[2]: benchmarks/optimization.md
+[4]: benchmarks/ADMBmemoryTest.pdf
+[5]: benchmarks/compilers.md

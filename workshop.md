@@ -17,8 +17,8 @@
 
 
 
-[1]: workshop/la-jolla-2010.html
-[2]: workshop/santa-barbara-2011.html
-[3]: workshop/honolulu-2012.html
-[4]: workshop/seattle-2013.html
-[5]: workshop/reykjavik-2013.html
+[1]: workshop/la-jolla-2010.md
+[2]: workshop/santa-barbara-2011.md
+[3]: workshop/honolulu-2012.md
+[4]: workshop/seattle-2013.md
+[5]: workshop/reykjavik-2013.md

@@ -18,8 +18,8 @@ How to contribute documentation, including guidelines for improving the function
 
 
 
-[1]: contribute-documentation/documenting-admb-code.html
-[2]: contribute-documentation/functions.html
-[3]: contribute-documentation/plone.html
-[4]: contribute-documentation/faq.html
-[5]: contribute-documentation/buildbot-google.html
+[1]: contribute-documentation/documenting-admb-code.md
+[2]: contribute-documentation/functions.md
+[3]: contribute-documentation/plone.md
+[4]: contribute-documentation/faq.md
+[5]: contribute-documentation/buildbot-google.md

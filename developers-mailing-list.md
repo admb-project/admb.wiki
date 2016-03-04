@@ -8,5 +8,5 @@ Recent messages are on the [Google Group][1] site and older messages (before 1 A
 
 To subscribe, email _**developers-request@admb-project.org**_ with subject _**subscribe developers@admb-project.org**_
 
-[1]: https://groups.google.com/a/admb-project.org/d/forum/developers ""
+[1]: https://groups.google.com/a/admb-project.org/d/forum/developers
 [2]: http://lists.admb-project.org/pipermail/developers/

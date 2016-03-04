@@ -8,5 +8,5 @@
 
 
 
-[1]: packaging/debian.html
-[2]: packaging/gentoo.html
+[1]: packaging/debian.md
+[2]: packaging/gentoo.md

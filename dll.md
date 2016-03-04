@@ -18,10 +18,10 @@ Ongoing effort to make DLL compilation a standard option in ADMB (Aaron, Allan, 
 
 
 
-[1]: dll/2012-03-26-email.html
-[2]: dll/success-arni.html
-[3]: dll/simpdll.html
+[1]: dll/2012-03-26-email.md
+[2]: dll/success-arni.md
+[3]: dll/simpdll.md
 [4]: http://www.admb-project.org/application.png
-[5]: dll/simpdll.tpl/view.html
-[6]: dll/example-compilng-dll-using-ms-visual-c/view.html
-[7]: dll/dll-compilation-for-vs-with-an-r-access-example.html
+[5]: dll/simpdll.tpl.md
+[6]: dll/example-compilng-dll-using-ms-visual-c.md
+[7]: dll/dll-compilation-for-vs-with-an-r-access-example.md
