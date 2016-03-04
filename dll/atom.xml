@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/dll" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/dll/atom.xml"/>
+  <title type="html">DLL Compilation</title>
+  <subtitle>Ongoing effort to make DLL compilation a standard option in ADMB (Aaron, Allan, Arni, Chris, Iago, Laurie, Matthew, Weihai)</subtitle>
+  <updated>2013-05-22T14:22:01-07:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll"/>
+  <id>urn:syndication:eecb3898-c253-4345-a093-c45902508c53</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>DLL compilation for VS with an R access example</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example"/>
+      
+      <id>urn:syndication:ad0f719e-40a9-4790-802d-fae91178f0fc</id>
+      <summary>DLL compilation for the Windows VS compiler is now working.  Enter the following command at the command line in the directory in which you save these files: admb - d simple.  Open the R gui in the same directory and issue this command: source("simple.r"). Then look at the ouput object: xx</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-05-22T14:25:02-07:00</published>
+
+      <updated>2013-05-22T14:25:02-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Example compilng dll using MS Visual C++</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll/example-compilng-dll-using-ms-visual-c/view"/>
+      <link rel="enclosure" length="1799" href="http://www.admb-project.org/developers/dll/example-compilng-dll-using-ms-visual-c/@@download/file/%sMSvc_dll.R" type="application/octet-stream"/>
+      <id>urn:syndication:d8440426-54b7-4da4-be01-0aafcd22f7f4</id>
+      <summary>Compiling commands for DOS and r-code showing how to compile a dll and run it in R.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T15:32:16-07:00</published>
+
+      <updated>2012-03-26T15:32:16-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>2012-03-26 Email</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll/2012-03-26-email"/>
+      
+      <id>urn:syndication:745ed51a-b829-470c-a911-9297746d69b1</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T07:23:20-07:00</published>
+
+      <updated>2012-03-26T07:23:20-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>simpdll.tpl</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll/simpdll.tpl/view"/>
+      <link rel="enclosure" length="254" href="http://www.admb-project.org/developers/dll/simpdll.tpl/@@download/file/%ssimpdll.tpl" type="application/octet-stream"/>
+      <id>urn:syndication:0637cb16-d558-4409-a3d2-725532d03f43</id>
+      <summary>Example from ADMB user manual</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T07:28:23-07:00</published>
+
+      <updated>2012-03-26T07:28:23-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>simpdll</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll/simpdll"/>
+      
+      <id>urn:syndication:d2dfbe69-2318-4a82-93a7-31795e2eef5f</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T07:45:20-07:00</published>
+
+      <updated>2012-03-26T07:45:20-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>DLL Success - Arni</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll/success-arni"/>
+      
+      <id>urn:syndication:829fd464-9934-4bcc-b84a-8944bd9c00ac</id>
+      <summary>Please upload your platform-specific DLL "success stories"</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T07:55:00-07:00</published>
+
+      <updated>2012-03-26T16:23:09-07:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

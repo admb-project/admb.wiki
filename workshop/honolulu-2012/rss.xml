@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Honolulu, 2012</title>
+    <link>http://www.admb-project.org/developers/workshop/honolulu-2012</link>
+    <description>ADMB Developers' Workshop, Univ Hawaii, 13-16 Mar 2012</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>March 2012 Developer Workshop Report</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/march-2012-developer-workshop-report/view</link>
+      <description></description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/march-2012-developer-workshop-report/view</guid>
+    </item>
+    <item>
+      <title>Factors in admb?</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/factors-in-admb/view</link>
+      <description></description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/factors-in-admb/view</guid>
+    </item>
+    <item>
+      <title>gdb-refcard.pdf</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/gdb-refcard.pdf/view</link>
+      <description>GDB reference card</description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/gdb-refcard.pdf/view</guid>
+    </item>
+    <item>
+      <title>gource.mp4</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/gource.mp4/view</link>
+      <description>Video showing commits during workshop</description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/gource.mp4/view</guid>
+    </item>
+    <item>
+      <title>group picture</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/group-picture/view</link>
+      <description></description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/group-picture/view</guid>
+    </item>
+    <item>
+      <title>Open MPI Presentation</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/open-mpi-presentation/view</link>
+      <description>Presentation about the parallelization efforts.</description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/open-mpi-presentation/view</guid>
+    </item>
+    <item>
+      <title>Parallelization in ADMB</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/parallelization-in-admb/view</link>
+      <description>Short writeup on how to enable parallelization with select models in ADMB</description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/parallelization-in-admb/view</guid>
+    </item>
+    <item>
+      <title>Simple Makefile for ADMB</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/simple-makefile-for-admb</link>
+      <description>Tested with gnu make under 64bit linux. Some modifications required for other configurations. Steve added contributed libraries to path.</description>
+      <pubDate>2012-03-16T17:15:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/simple-makefile-for-admb</guid>
+    </item>
+    <item>
+      <title>Spatial models in ADMB</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/spatial-models-in-admb/view</link>
+      <description></description>
+      <pubDate>2013-01-12T00:09:29Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/spatial-models-in-admb/view</guid>
+    </item>
+    <item>
+      <title>Trapping floating point errors</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/trapping-floating-point-errors</link>
+      <description>Dave's simple additions to a TPL file to trap floating point errors</description>
+      <pubDate>2012-03-16T20:55:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/trapping-floating-point-errors</guid>
+    </item>
+    <item>
+      <title>User Contributed Libraries</title>
+      <link>http://www.admb-project.org/developers/workshop/honolulu-2012/user-contributed-libraries/view</link>
+      <description>A short presentation on how to use Contributed Libraries in ADMB</description>
+      <pubDate>2013-01-12T00:09:30Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/honolulu-2012/user-contributed-libraries/view</guid>
+    </item>
+  </channel>
+</rss>

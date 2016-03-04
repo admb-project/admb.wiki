@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Packaging for Linux/Mac</title>
+    <link>http://www.admb-project.org/developers/packaging</link>
+    <description></description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>Packaging (Debian)</title>
+      <link>http://www.admb-project.org/developers/packaging/debian</link>
+      <description>Ongoing effort to standardize the ADMB build process (Aaron, Arni, Barak, Johnoel); the goal is to make ADMB available in the standard Debian package repository</description>
+      <pubDate>2012-03-07T23:40:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packaging/debian</guid>
+    </item>
+    <item>
+      <title>Packaging (Gentoo)</title>
+      <link>http://www.admb-project.org/developers/packaging/gentoo</link>
+      <description>Ongoing effort to standardize the ADMB build process (Arni, Hugo, Johnoel); the goal is to make ADMB available in the standard Gentoo package repository</description>
+      <pubDate>2012-03-26T18:45:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packaging/gentoo</guid>
+    </item>
+  </channel>
+</rss>

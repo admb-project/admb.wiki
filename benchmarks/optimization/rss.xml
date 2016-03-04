@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Optimization software</title>
+    <link>http://www.admb-project.org/developers/benchmarks/optimization</link>
+    <description>ADMB, R, BUGS, etc.</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>Obsolete benchmark (1998/2006)</title>
+      <link>http://www.admb-project.org/developers/benchmarks/optimization/obsolete</link>
+      <description>ADMB vs. Gauss vs. Matlab vs. R/S-Plus</description>
+      <pubDate>2010-06-17T02:45:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/benchmarks/optimization/obsolete</guid>
+    </item>
+    <item>
+      <title>NCEAS benchmark (Bolker et al. 2013)</title>
+      <link>http://www.admb-project.org/developers/benchmarks/optimization/nceas.pdf/view</link>
+      <description>ADMB vs. R. vs. BUGS</description>
+      <pubDate>2014-06-26T14:32:52Z</pubDate>
+      <guid>http://www.admb-project.org/developers/benchmarks/optimization/nceas.pdf/view</guid>
+    </item>
+    <item>
+      <title>nceas.png</title>
+      <link>http://www.admb-project.org/developers/benchmarks/optimization/nceas.png/view</link>
+      <description></description>
+      <pubDate>2014-06-26T14:34:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/benchmarks/optimization/nceas.png/view</guid>
+    </item>
+  </channel>
+</rss>

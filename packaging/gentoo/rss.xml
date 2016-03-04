@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Packaging (Gentoo)</title>
+    <link>http://www.admb-project.org/developers/packaging/gentoo</link>
+    <description>Ongoing effort to standardize the ADMB build process (Arni, Hugo, Johnoel); the goal is to make ADMB available in the standard Gentoo package repository</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>Gentoo Package Status</title>
+      <link>http://www.admb-project.org/developers/packaging/gentoo/gentoo-package-status</link>
+      <description>By Hugo Mildenberger</description>
+      <pubDate>2012-03-26T18:46:51Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packaging/gentoo/gentoo-package-status</guid>
+    </item>
+  </channel>
+</rss>

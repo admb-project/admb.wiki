@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/packaging/debian" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/packaging/debian/atom.xml"/>
+  <title type="html">Packaging (Debian)</title>
+  <subtitle>Ongoing effort to standardize the ADMB build process (Aaron, Arni, Barak, Johnoel); the goal is to make ADMB available in the standard Debian package repository</subtitle>
+  <updated>2014-02-19T00:39:31-08:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packaging/debian"/>
+  <id>urn:syndication:4eac8e38-8563-4fe0-babb-2444007644c1</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>2012-03-08 Patches</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packaging/debian/2012-03-08-patches"/>
+      
+      <id>urn:syndication:7cfa23ca-6889-467d-a2f7-1e3ac904ea01</id>
+      <summary>By Barak Pearlmutter</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T05:19:15-07:00</published>
+
+      <updated>2013-01-11T16:34:18-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>man.1</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packaging/debian/man.1/view"/>
+      <link rel="enclosure" length="2293" href="http://www.admb-project.org/developers/packaging/debian/man.1/@@download/file/%sman.1" type="application/octet-stream"/>
+      <id>urn:syndication:836af2ce-4f62-4cd0-8398-0ed00367f732</id>
+      <summary>By Aaron Greenberg</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:33:05-08:00</published>
+
+      <updated>2013-01-11T16:33:05-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>man.pdf</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packaging/debian/man.pdf/view"/>
+      <link rel="enclosure" length="5503" href="http://www.admb-project.org/developers/packaging/debian/man.pdf/@@download/file/%sman.pdf" type="application/pdf"/>
+      <id>urn:syndication:52e37e79-2ee1-4297-8b38-2bd2846fb093</id>
+      <summary>By Aaron Greenberg</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:33:05-08:00</published>
+
+      <updated>2013-01-11T16:33:05-08:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/workshop/honolulu-2012" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/workshop/honolulu-2012/atom.xml"/>
+  <title type="html">Honolulu, 2012</title>
+  <subtitle>ADMB Developers' Workshop, Univ Hawaii, 13-16 Mar 2012</subtitle>
+  <updated>2013-05-12T06:44:23-07:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012"/>
+  <id>urn:syndication:0b099b70-8872-4b9a-8dde-79b18cf1d894</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name></name>
+    <email>johnoel@hawaii.edu</email>
+  </author>
+
+  
+    <entry>
+      <title>March 2012 Developer Workshop Report</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/march-2012-developer-workshop-report/view"/>
+      <link rel="enclosure" length="352709" href="http://www.admb-project.org/developers/workshop/honolulu-2012/march-2012-developer-workshop-report/@@download/file/%sMarch2012DevelopersWorkshopReport.pdf" type="application/pdf"/>
+      <id>urn:syndication:2a0cfd4a-3861-4e36-99e7-4aa9b681ffa8</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Factors in admb?</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/factors-in-admb/view"/>
+      <link rel="enclosure" length="190464" href="http://www.admb-project.org/developers/workshop/honolulu-2012/factors-in-admb/@@download/file/%sanielsen.pdf" type="application/pdf"/>
+      <id>urn:syndication:59e8d37c-ead6-4d27-b6a6-0ce3f43d4ff7</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>gdb-refcard.pdf</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/gdb-refcard.pdf/view"/>
+      <link rel="enclosure" length="82655" href="http://www.admb-project.org/developers/workshop/honolulu-2012/gdb-refcard.pdf/@@download/file/%sgdb-refcard.pdf" type="application/pdf"/>
+      <id>urn:syndication:038af26c-f03b-441b-8df4-ff1b25a4e789</id>
+      <summary>GDB reference card</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>gource.mp4</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/gource.mp4/view"/>
+      <link rel="enclosure" length="4638930" href="http://www.admb-project.org/developers/workshop/honolulu-2012/gource.mp4/@@download/file/%sgource.mp4" type="video/mp4"/>
+      <id>urn:syndication:6239db07-86dc-4e2f-8c30-c87722df5363</id>
+      <summary>Video showing commits during workshop</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>group picture</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/group-picture/view"/>
+      <link rel="enclosure" length="3434261" href="http://www.admb-project.org/developers/workshop/honolulu-2012/group-picture/@@download/file/%sP1230635.JPG" type="image/jpeg"/>
+      <id>urn:syndication:c1dbe7f7-4dfd-43d4-baca-2a3ec65d96ff</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Open MPI Presentation</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/open-mpi-presentation/view"/>
+      <link rel="enclosure" length="346228" href="http://www.admb-project.org/developers/workshop/honolulu-2012/open-mpi-presentation/@@download/file/%smpi_pres.pdf" type="application/pdf"/>
+      <id>urn:syndication:1353b9bf-3e1a-41d2-a6b3-d63200b171c7</id>
+      <summary>Presentation about the parallelization efforts.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Parallelization in ADMB</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/parallelization-in-admb/view"/>
+      <link rel="enclosure" length="94393" href="http://www.admb-project.org/developers/workshop/honolulu-2012/parallelization-in-admb/@@download/file/%sopenmpi.pdf" type="application/pdf"/>
+      <id>urn:syndication:8ba0e634-bd4e-4e3a-971e-6d6d7b9eacb4</id>
+      <summary>Short writeup on how to enable parallelization with select models in ADMB</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Simple Makefile for ADMB</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/simple-makefile-for-admb"/>
+      
+      <id>urn:syndication:8329fa8e-11d6-4d23-aa8e-ba17be12f77a</id>
+      <summary>Tested with gnu make under 64bit linux. Some modifications required for other configurations. Steve added contributed libraries to path.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-16T10:15:00-07:00</published>
+
+      <updated>2013-01-11T16:23:35-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Spatial models in ADMB</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/spatial-models-in-admb/view"/>
+      <link rel="enclosure" length="266469" href="http://www.admb-project.org/developers/workshop/honolulu-2012/spatial-models-in-admb/@@download/file/%sspatial_honolulu.pdf" type="application/pdf"/>
+      <id>urn:syndication:c4e6b715-770f-4c62-b7a3-c33426c23704</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:29-08:00</published>
+
+      <updated>2013-01-11T16:09:29-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Trapping floating point errors</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/trapping-floating-point-errors"/>
+      
+      <id>urn:syndication:989593e5-e04f-4dff-9ec8-090973c73275</id>
+      <summary>Dave's simple additions to a TPL file to trap floating point errors</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-16T13:55:00-07:00</published>
+
+      <updated>2013-01-11T16:23:23-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>User Contributed Libraries</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/honolulu-2012/user-contributed-libraries/view"/>
+      <link rel="enclosure" length="92744" href="http://www.admb-project.org/developers/workshop/honolulu-2012/user-contributed-libraries/@@download/file/%sContribLib.pdf" type="application/pdf"/>
+      <id>urn:syndication:bde9a140-dc38-49c4-a634-be49240b0a8b</id>
+      <summary>A short presentation on how to use Contributed Libraries in ADMB</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:09:30-08:00</published>
+
+      <updated>2013-01-11T16:09:30-08:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

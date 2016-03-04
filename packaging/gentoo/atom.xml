@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/packaging/gentoo" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/packaging/gentoo/atom.xml"/>
+  <title type="html">Packaging (Gentoo)</title>
+  <subtitle>Ongoing effort to standardize the ADMB build process (Arni, Hugo, Johnoel); the goal is to make ADMB available in the standard Gentoo package repository</subtitle>
+  <updated>2014-02-19T00:39:47-08:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packaging/gentoo"/>
+  <id>urn:syndication:093cb2b4-7111-4817-91c3-2f29bf01b7d7</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>Gentoo Package Status</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packaging/gentoo/gentoo-package-status"/>
+      
+      <id>urn:syndication:5d213224-eca7-4977-8473-9308fbbe0816</id>
+      <summary>By Hugo Mildenberger</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T11:46:51-07:00</published>
+
+      <updated>2013-01-11T16:34:30-08:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

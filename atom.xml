@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/atom.xml"/>
+  <title type="html">Developers</title>
+  <subtitle>Please contact developers@admb-project.org if you are interested in actively participating in development of ADMB.</subtitle>
+  <updated>2012-03-22T13:50:15-07:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers"/>
+  <id>urn:syndication:06df2938c4447ba0125afe31e94181f0</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>John Sibert</name>
+    <email>sibert@hawaii.edu</email>
+  </author>
+
+  
+    <entry>
+      <title>Source repository on GitHub</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/github"/>
+      
+      <id>urn:syndication:82ab84431f804c36b346242cfcca3b0d</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2015-07-13T14:09:20-07:00</published>
+
+      <updated>2015-07-13T14:09:20-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>TMB</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/tmb"/>
+      
+      <id>urn:syndication:65654dc12d88463f82df2dd544435d48</id>
+      <summary>Files related to Template Model Builder (TMB)</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-05-28T14:16:08-07:00</published>
+
+      <updated>2014-05-28T14:16:08-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Windows</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/windows"/>
+      
+      <id>urn:syndication:39800b4cfa3c471aa0f3d6f98448ebb1</id>
+      <summary>Building ADMB from source on Windows - Development area</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-11-29T11:42:51-08:00</published>
+
+      <updated>2013-11-29T11:42:51-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Parallel</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/parallel"/>
+      
+      <id>urn:syndication:94daa3d4-41c8-4b85-a154-183b8427314f</id>
+      <summary>Ongoing development towards parallel capability in ADMB</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-06-15T05:43:33-07:00</published>
+
+      <updated>2013-09-12T15:10:25-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Developers Mailing List</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/developers-mailing-list"/>
+      
+      <id>urn:syndication:d89e51a3-36a1-48dc-b82c-645aa7365f30</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-02-20T12:20:00-08:00</published>
+
+      <updated>2015-05-20T09:47:00-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Creating Custom Libraries</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packages"/>
+      
+      <id>urn:syndication:d76740fc-b599-4c3d-870f-b864493768d3</id>
+      <summary>User-contributed packages containing ADMB functions</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2010-06-18T05:05:00-07:00</published>
+
+      <updated>2013-11-19T14:01:31-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Developers' Workshops</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop"/>
+      
+      <id>urn:syndication:633c3116-c171-442a-b242-9cd3b083ad1e</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:20:00-08:00</published>
+
+      <updated>2013-08-05T14:07:27-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>ADMB Beer Points</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/beer-points"/>
+      
+      <id>urn:syndication:5452dcd5-48f7-4d5e-b5c1-1f12fb91d758</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-04-16T14:50:00-07:00</published>
+
+      <updated>2013-09-11T15:19:37-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>ADMB Coding Standards</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/coding-standards"/>
+      
+      <id>urn:syndication:8ee9b258-22dd-415a-b468-783c701d2b8c</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-02-02T13:10:00-08:00</published>
+
+      <updated>2013-02-15T10:23:14-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>ADMB Release Procedure </title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/release-procedure"/>
+      
+      <id>urn:syndication:99d4cd70-28ad-4b40-830a-2915941a8d14</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-04-03T15:25:00-07:00</published>
+
+      <updated>2012-04-04T13:06:49-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Benchmarks</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/benchmarks"/>
+      
+      <id>urn:syndication:574c0768-b46c-45f0-85aa-e09973880f62</id>
+      <summary>Performance of different compilers and optimization software</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2010-06-16T20:15:00-07:00</published>
+
+      <updated>2013-02-23T06:10:21-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Contribute Documentation</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation"/>
+      
+      <id>urn:syndication:f0c4f49e-da85-4ffa-a26c-4e6f5a57a436</id>
+      <summary>How to contribute documentation, including guidelines for improving the function reference guide</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2010-06-18T03:20:00-07:00</published>
+
+      <updated>2012-08-30T10:09:08-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>DLL Compilation</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/dll"/>
+      
+      <id>urn:syndication:eecb3898-c253-4345-a093-c45902508c53</id>
+      <summary>Ongoing effort to make DLL compilation a standard option in ADMB (Aaron, Allan, Arni, Chris, Iago, Laurie, Matthew, Weihai)</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T06:40:00-07:00</published>
+
+      <updated>2013-05-22T14:22:01-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>ADMB Core Team</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/core-team"/>
+      
+      <id>urn:syndication:0202af78-6bdc-4e06-90ac-740d099bf8c2</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-04-06T06:35:00-07:00</published>
+
+      <updated>2013-10-07T09:02:23-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Control Files</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl"/>
+      
+      <id>urn:syndication:c76eba6cbc0e4993a594625552d6acac</id>
+      <summary>Documentation of the LUP vector, an improvement in ADMB (rev1509, 2014-01-15) that makes it easier to specify parameter bounds and phases in 'control files'.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:25:00-08:00</published>
+
+      <updated>2014-04-16T08:24:47-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Packaging for Linux/Mac</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/packaging"/>
+      
+      <id>urn:syndication:a1fafca2-8656-40f5-aec7-349c2b2ae6c0</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T16:35:00-08:00</published>
+
+      <updated>2014-02-19T00:39:14-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>MCMC</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/mcmc"/>
+      
+      <id>urn:syndication:ff68f053c31f4916b8cb0f923207f24b</id>
+      <summary>Ongoing development towards MCMC improvements</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-09-11T09:45:00-07:00</published>
+
+      <updated>2013-09-11T15:33:42-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Source Code Directory Tree </title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/source-tree"/>
+      
+      <id>urn:syndication:1cd81c2b829e4e7096e2f07d7da3320c</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-09-23T12:35:00-07:00</published>
+
+      <updated>2014-10-28T17:27:29-07:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

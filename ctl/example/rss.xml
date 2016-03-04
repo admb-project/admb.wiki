@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>example</title>
+    <link>http://www.admb-project.org/developers/ctl/example</link>
+    <description>Steve Martell's proof of concept</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>example.dat</title>
+      <link>http://www.admb-project.org/developers/ctl/example/example.dat/view</link>
+      <description></description>
+      <pubDate>2014-01-18T09:33:09Z</pubDate>
+      <guid>http://www.admb-project.org/developers/ctl/example/example.dat/view</guid>
+    </item>
+    <item>
+      <title>example.ctl</title>
+      <link>http://www.admb-project.org/developers/ctl/example/example.ctl/view</link>
+      <description></description>
+      <pubDate>2014-01-18T09:32:48Z</pubDate>
+      <guid>http://www.admb-project.org/developers/ctl/example/example.ctl/view</guid>
+    </item>
+    <item>
+      <title>example.tpl</title>
+      <link>http://www.admb-project.org/developers/ctl/example/example.tpl/view</link>
+      <description></description>
+      <pubDate>2014-01-18T09:34:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/ctl/example/example.tpl/view</guid>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/benchmarks/RSS">
+  <title>Benchmarks</title>
+  <link>http://www.admb-project.org/developers/benchmarks</link>
+  <description>Performance of different compilers and optimization software</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/benchmarks/optimization"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/benchmarks/compilers"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/benchmarks/ADMBmemoryTest.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/benchmarks/benchmark-tools"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/benchmarks/optimization">
+    <title>Optimization software</title>
+    <link>http://www.admb-project.org/developers/benchmarks/optimization</link>
+    <description>ADMB, R, BUGS, etc.</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-03-01T17:45:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/benchmarks/compilers">
+    <title>Compilers</title>
+    <link>http://www.admb-project.org/developers/benchmarks/compilers</link>
+    <description>GCC vs. Visual C++ vs. Borland (Windows vs. Linux, 32 bit vs. 64 bit)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2008-12-17T18:30:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/benchmarks/ADMBmemoryTest.pdf/view">
+    <title>ADMB memory test</title>
+    <link>http://www.admb-project.org/developers/benchmarks/ADMBmemoryTest.pdf/view</link>
+    <description>Write-up of some tests conducted by Ian Taylor and Allan Hicks on memory use, run time, and temporary file sizes.
+
+For background, see "Compilers" page.</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2012-03-26T12:00:33Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/benchmarks/benchmark-tools">
+    <title>Benchmark tools</title>
+    <link>http://www.admb-project.org/developers/benchmarks/benchmark-tools</link>
+    <description>R functions, Dos scripts</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2011-02-11T04:56:06Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

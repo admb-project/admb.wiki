@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>La Jolla, 2010</title>
+    <link>http://www.admb-project.org/developers/workshop/la-jolla-2010</link>
+    <description>ADMB Developers' Workshop, IATTC, 29-31 Mar 2010</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>ADMB Meeting report</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMeetingReportv3.pdf/view</link>
+      <description>Final version of meeting report.  Enjoy, fonts and all (maybe...)</description>
+      <pubDate>2013-01-11T23:49:52Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMeetingReportv3.pdf/view</guid>
+    </item>
+    <item>
+      <title>Draft Meeting Agenda</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMarchMeetingAgenda-rev3.doc/view</link>
+      <description></description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMarchMeetingAgenda-rev3.doc/view</guid>
+    </item>
+    <item>
+      <title>Interfacing R and ADMB</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/InterfacingADMBwithR.pdf/view</link>
+      <description>A short summary of existing projects and interfaces</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/InterfacingADMBwithR.pdf/view</guid>
+    </item>
+    <item>
+      <title>ADMB Development Priorities</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMB-development-priorities-rev3.pdf/view</link>
+      <description>Report of ad hoc Group on Future ADMB Developments
+Present: Dave Fournier, John Sibert, Jim Ianelli and Mark Maunder
+Noumea, February 23, 2020.</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMB-development-priorities-rev3.pdf/view</guid>
+    </item>
+    <item>
+      <title>Hybrid MCMC 1</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/ham-mcmc.pdf/view</link>
+      <description>"MCMC using Hamiltonian dynamics"  by Radford M. Neal, Dept. of Statistics and Dept. of Computer Science, University of Toronto.
+See http://www.cs.utoronto.ca/~radford/ham-mcmc.abstract.html"</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/ham-mcmc.pdf/view</guid>
+    </item>
+    <item>
+      <title>Hybrid MCMC 2</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/Hansen2002-HybridMCMC.pdf/view</link>
+      <description>"Use of probability gradients in hybrid MCMC and a new convergence test"  by
+Kenneth M. Hanson, Los Alamos National Laboratory. See 
+http://public.lanl.gov/kmh/publications/</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/Hansen2002-HybridMCMC.pdf/view</guid>
+    </item>
+    <item>
+      <title>Weekly website usage: admb-project.org</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/admb-project.org-1.pdf/view</link>
+      <description>From google analytics</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/admb-project.org-1.pdf/view</guid>
+    </item>
+    <item>
+      <title>Annual website usage: admb-project.org</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/Analytics_admb-project.org_20090325-20100325.pdf/view</link>
+      <description>From Google Analytics</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/Analytics_admb-project.org_20090325-20100325.pdf/view</guid>
+    </item>
+    <item>
+      <title>Weekly website usage: code google download and code repository site</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project.pdf/view</link>
+      <description>From google analytics</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project.pdf/view</guid>
+    </item>
+    <item>
+      <title>Annual website usage: code google download and code repository site</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project-_20090325-20100325.pdf/view</link>
+      <description>From Google Analytics</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project-_20090325-20100325.pdf/view</guid>
+    </item>
+    <item>
+      <title>ADMB Getting Started Guide (draft)</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBGettingStartedGuide.pdf/view</link>
+      <description>Jim Regetz, Mark Schildhauer and colleagues at NCEAS have created a very nice introductory guide to ADMB. Jim is looking for feedback and some really good example applications that would attract ecologists to ADMB.</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBGettingStartedGuide.pdf/view</guid>
+    </item>
+    <item>
+      <title>Statistical models for population reconstruction using age-at-harvest data</title>
+      <link>http://www.admb-project.org/developers/workshop/la-jolla-2010/Gove_etal2002.pdf/view</link>
+      <description>Gove et al 2002 Journal of Wildlife Managment 66(2):310-320. Is this a good example to attract ecologists to ADMB?</description>
+      <pubDate>2013-01-11T23:49:53Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/la-jolla-2010/Gove_etal2002.pdf/view</guid>
+    </item>
+  </channel>
+</rss>

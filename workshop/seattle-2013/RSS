@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/RSS">
+  <title>Seattle, 2013</title>
+  <link>http://www.admb-project.org/developers/workshop/seattle-2013</link>
+  <description>ADMB Developers' Workshop, UW, 4-7 Jun 2013</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/seattle-2013/June2013workshopagenda.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/seattle-2013/hotel-and-transportation-options/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/seattle-2013/workshop-report/view"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/June2013workshopagenda.pdf/view">
+    <title>Workshop Agenda</title>
+    <link>http://www.admb-project.org/developers/workshop/seattle-2013/June2013workshopagenda.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-05-31T04:33:03Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos">
+    <title>BBQ photos</title>
+    <link>http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-06-06T17:53:14Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/hotel-and-transportation-options/view">
+    <title>Hotel and transportation options</title>
+    <link>http://www.admb-project.org/developers/workshop/seattle-2013/hotel-and-transportation-options/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-04-29T19:49:49Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/workshop-report/view">
+    <title>Workshop report</title>
+    <link>http://www.admb-project.org/developers/workshop/seattle-2013/workshop-report/view</link>
+    <description>The report of the 4th developers workshop (North American edition)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-08-07T00:27:40Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

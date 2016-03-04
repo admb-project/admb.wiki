@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Benchmark tools</title>
+    <link>http://www.admb-project.org/developers/benchmarks/benchmark-tools</link>
+    <description>R functions, Dos scripts</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>bench.bat</title>
+      <link>http://www.admb-project.org/developers/benchmarks/benchmark-tools/bench.bat/view</link>
+      <description>Simple Dos script to measure run time</description>
+      <pubDate>2012-03-26T12:00:33Z</pubDate>
+      <guid>http://www.admb-project.org/developers/benchmarks/benchmark-tools/bench.bat/view</guid>
+    </item>
+    <item>
+      <title>benchmark.bat</title>
+      <link>http://www.admb-project.org/developers/benchmarks/benchmark-tools/benchmark.bat/view</link>
+      <description>Elaborate Dos script to measure run time (requires R with 'gmt' package)</description>
+      <pubDate>2012-03-26T12:00:33Z</pubDate>
+      <guid>http://www.admb-project.org/developers/benchmarks/benchmark-tools/benchmark.bat/view</guid>
+    </item>
+    <item>
+      <title> testing_memory_inputs_functions.R</title>
+      <link>http://www.admb-project.org/developers/benchmarks/benchmark-tools/testing_memory_inputs_functions.R/view</link>
+      <description>R code associated with the ADMB memory tests conducted by Ian Taylor and Allan Hicks on memory use, run time, and temporary file sizes.
+
+For background, see "Compilers" page.</description>
+      <pubDate>2012-03-26T12:00:33Z</pubDate>
+      <guid>http://www.admb-project.org/developers/benchmarks/benchmark-tools/testing_memory_inputs_functions.R/view</guid>
+    </item>
+  </channel>
+</rss>

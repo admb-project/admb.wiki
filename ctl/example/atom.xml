@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/ctl/example" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/ctl/example/atom.xml"/>
+  <title type="html">example</title>
+  <subtitle>Steve Martell's proof of concept</subtitle>
+  <updated>2014-01-18T01:31:11-08:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/example"/>
+  <id>urn:syndication:568b75c981fb434b9402448372a008cc</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>example.dat</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/example/example.dat/view"/>
+      <link rel="enclosure" length="179" href="http://www.admb-project.org/developers/ctl/example/example.dat/@@download/file/%sexample.dat" type="chemical/x-mopac-input"/>
+      <id>urn:syndication:6f2b0cddf800417d9f7929f36f090a22</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:33:09-08:00</published>
+
+      <updated>2014-01-18T01:33:09-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>example.ctl</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/example/example.ctl/view"/>
+      <link rel="enclosure" length="60" href="http://www.admb-project.org/developers/ctl/example/example.ctl/@@download/file/%sexample.ctl" type="application/octet-stream"/>
+      <id>urn:syndication:e1991dc015e7493285f98e89d07bb6f1</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:32:48-08:00</published>
+
+      <updated>2014-01-18T01:32:48-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>example.tpl</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/example/example.tpl/view"/>
+      <link rel="enclosure" length="533" href="http://www.admb-project.org/developers/ctl/example/example.tpl/@@download/file/%sexample.tpl" type="application/octet-stream"/>
+      <id>urn:syndication:f5275961c2624071a4f839b25b76e940</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:34:00-08:00</published>
+
+      <updated>2014-01-18T01:34:00-08:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

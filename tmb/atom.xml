@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/tmb" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/tmb/atom.xml"/>
+  <title type="html">TMB</title>
+  <subtitle>Files related to Template Model Builder (TMB)</subtitle>
+  <updated>2014-05-28T14:16:08-07:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/tmb"/>
+  <id>urn:syndication:65654dc12d88463f82df2dd544435d48</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>tmb_cpp.pdf</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/tmb/tmb_cpp.pdf/view"/>
+      <link rel="enclosure" length="1985922" href="http://www.admb-project.org/developers/tmb/tmb_cpp.pdf/@@download/file/%stmb_cpp.pdf" type="application/pdf"/>
+      <id>urn:syndication:7ada9dcb8d3b4f6e9aeed047fb07de41</id>
+      <summary>Doxygen reference for the C++ side of TMB</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-05-28T14:26:14-07:00</published>
+
+      <updated>2014-05-28T14:26:14-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>tmb_r.pdf</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/tmb/tmb_r.pdf/view"/>
+      <link rel="enclosure" length="153912" href="http://www.admb-project.org/developers/tmb/tmb_r.pdf/@@download/file/%stmb_r.pdf" type="application/pdf"/>
+      <id>urn:syndication:4ee0227efa3d40eb81a760a8b203ff7c</id>
+      <summary>R function reference for TMB</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-05-28T14:51:16-07:00</published>
+
+      <updated>2014-05-28T14:51:16-07:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

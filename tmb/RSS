@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/tmb/RSS">
+  <title>TMB</title>
+  <link>http://www.admb-project.org/developers/tmb</link>
+  <description>Files related to Template Model Builder (TMB)</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/tmb/tmb_cpp.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/tmb/tmb_r.pdf/view"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/tmb/tmb_cpp.pdf/view">
+    <title>tmb_cpp.pdf</title>
+    <link>http://www.admb-project.org/developers/tmb/tmb_cpp.pdf/view</link>
+    <description>Doxygen reference for the C++ side of TMB</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-05-28T21:26:14Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/tmb/tmb_r.pdf/view">
+    <title>tmb_r.pdf</title>
+    <link>http://www.admb-project.org/developers/tmb/tmb_r.pdf/view</link>
+    <description>R function reference for TMB</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-05-28T21:51:16Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

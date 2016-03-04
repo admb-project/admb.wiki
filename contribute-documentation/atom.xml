@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/contribute-documentation" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/contribute-documentation/atom.xml"/>
+  <title type="html">Contribute Documentation</title>
+  <subtitle>How to contribute documentation, including guidelines for improving the function reference guide</subtitle>
+  <updated>2012-08-30T10:09:08-07:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation"/>
+  <id>urn:syndication:f0c4f49e-da85-4ffa-a26c-4e6f5a57a436</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>Documenting ADMB Functions and Classes</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/documenting-admb-code"/>
+      
+      <id>urn:syndication:05f1199e-98a0-4c46-8213-3bcfb9c229aa</id>
+      <summary>Guidelines for using Doxygen to create documentation for ADMB functions and classes. 
+
+Also known as the application programming interface (API), or more simply the dox.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2011-06-23T18:00:00-07:00</published>
+
+      <updated>2012-08-29T17:51:22-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Functions</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/functions"/>
+      
+      <id>urn:syndication:0977e09d-d5c3-4a44-aad8-d75abe3c2964</id>
+      <summary>Tools to see which functions need to be documented</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2011-06-23T18:55:00-07:00</published>
+
+      <updated>2012-03-26T05:05:17-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Plone</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/plone"/>
+      
+      <id>urn:syndication:6a823ffe-72e2-4549-8503-7fb23caf0d23</id>
+      <summary>How to use Plone</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2010-06-18T03:40:00-07:00</published>
+
+      <updated>2012-03-26T05:05:17-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>FAQ</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/faq"/>
+      
+      <id>urn:syndication:9e4f6fe2-db5c-49be-8636-cdd4b18a68ee</id>
+      <summary>Tools to maintain the FAQ page</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2010-07-03T02:25:00-07:00</published>
+
+      <updated>2012-03-26T05:05:17-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Buildbot and Google Code</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/buildbot-google"/>
+      
+      <id>urn:syndication:afa9e9c1-a652-4453-8112-f91c5964505d</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2009-04-27T18:45:00-07:00</published>
+
+      <updated>2012-03-26T05:05:17-07:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

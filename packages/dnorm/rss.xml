@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>dnorm</title>
+    <link>http://www.admb-project.org/developers/packages/dnorm</link>
+    <description>Documented version of Steve Martell's example package containing potential license and API documentation</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>Application Programming Interface</title>
+      <link>http://www.admb-project.org/developers/packages/dnorm/application-programming-interface</link>
+      <description>What Doxygen produced</description>
+      <pubDate>2010-06-19T07:40:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packages/dnorm/application-programming-interface</guid>
+    </item>
+    <item>
+      <title>dnorm source code</title>
+      <link>http://www.admb-project.org/developers/packages/dnorm/dnorm.cpp/view</link>
+      <description></description>
+      <pubDate>2013-01-21T19:36:25Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packages/dnorm/dnorm.cpp/view</guid>
+    </item>
+    <item>
+      <title>Doxyfile</title>
+      <link>http://www.admb-project.org/developers/packages/dnorm/dnorm.doxyfile/view</link>
+      <description>Doxygen parameters used for this example</description>
+      <pubDate>2013-01-21T19:36:25Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packages/dnorm/dnorm.doxyfile/view</guid>
+    </item>
+  </channel>
+</rss>

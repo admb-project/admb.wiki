@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Developers</title>
+    <link>http://www.admb-project.org/developers</link>
+    <description>Please contact developers@admb-project.org if you are interested in actively participating in development of ADMB.</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>Source repository on GitHub</title>
+      <link>http://www.admb-project.org/developers/github</link>
+      <description></description>
+      <pubDate>2015-07-13T21:09:20Z</pubDate>
+      <guid>http://www.admb-project.org/developers/github</guid>
+    </item>
+    <item>
+      <title>TMB</title>
+      <link>http://www.admb-project.org/developers/tmb</link>
+      <description>Files related to Template Model Builder (TMB)</description>
+      <pubDate>2014-05-28T21:16:08Z</pubDate>
+      <guid>http://www.admb-project.org/developers/tmb</guid>
+    </item>
+    <item>
+      <title>Windows</title>
+      <link>http://www.admb-project.org/developers/windows</link>
+      <description>Building ADMB from source on Windows - Development area</description>
+      <pubDate>2013-11-29T19:42:51Z</pubDate>
+      <guid>http://www.admb-project.org/developers/windows</guid>
+    </item>
+    <item>
+      <title>Parallel</title>
+      <link>http://www.admb-project.org/developers/parallel</link>
+      <description>Ongoing development towards parallel capability in ADMB</description>
+      <pubDate>2013-06-15T12:43:33Z</pubDate>
+      <guid>http://www.admb-project.org/developers/parallel</guid>
+    </item>
+    <item>
+      <title>Developers Mailing List</title>
+      <link>http://www.admb-project.org/developers/developers-mailing-list</link>
+      <description></description>
+      <pubDate>2013-02-20T20:20:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/developers-mailing-list</guid>
+    </item>
+    <item>
+      <title>Creating Custom Libraries</title>
+      <link>http://www.admb-project.org/developers/packages</link>
+      <description>User-contributed packages containing ADMB functions</description>
+      <pubDate>2010-06-18T12:05:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packages</guid>
+    </item>
+    <item>
+      <title>Developers' Workshops</title>
+      <link>http://www.admb-project.org/developers/workshop</link>
+      <description></description>
+      <pubDate>2013-01-12T00:20:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop</guid>
+    </item>
+    <item>
+      <title>ADMB Beer Points</title>
+      <link>http://www.admb-project.org/developers/beer-points</link>
+      <description></description>
+      <pubDate>2012-04-16T21:50:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/beer-points</guid>
+    </item>
+    <item>
+      <title>ADMB Coding Standards</title>
+      <link>http://www.admb-project.org/developers/coding-standards</link>
+      <description></description>
+      <pubDate>2012-02-02T21:10:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/coding-standards</guid>
+    </item>
+    <item>
+      <title>ADMB Release Procedure </title>
+      <link>http://www.admb-project.org/developers/release-procedure</link>
+      <description></description>
+      <pubDate>2012-04-03T22:25:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/release-procedure</guid>
+    </item>
+    <item>
+      <title>Benchmarks</title>
+      <link>http://www.admb-project.org/developers/benchmarks</link>
+      <description>Performance of different compilers and optimization software</description>
+      <pubDate>2010-06-17T03:15:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/benchmarks</guid>
+    </item>
+    <item>
+      <title>Contribute Documentation</title>
+      <link>http://www.admb-project.org/developers/contribute-documentation</link>
+      <description>How to contribute documentation, including guidelines for improving the function reference guide</description>
+      <pubDate>2010-06-18T10:20:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/contribute-documentation</guid>
+    </item>
+    <item>
+      <title>DLL Compilation</title>
+      <link>http://www.admb-project.org/developers/dll</link>
+      <description>Ongoing effort to make DLL compilation a standard option in ADMB (Aaron, Allan, Arni, Chris, Iago, Laurie, Matthew, Weihai)</description>
+      <pubDate>2012-03-26T13:40:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/dll</guid>
+    </item>
+    <item>
+      <title>ADMB Core Team</title>
+      <link>http://www.admb-project.org/developers/core-team</link>
+      <description></description>
+      <pubDate>2012-04-06T13:35:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/core-team</guid>
+    </item>
+    <item>
+      <title>Control Files</title>
+      <link>http://www.admb-project.org/developers/ctl</link>
+      <description>Documentation of the LUP vector, an improvement in ADMB (rev1509, 2014-01-15) that makes it easier to specify parameter bounds and phases in 'control files'.</description>
+      <pubDate>2014-01-18T09:25:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/ctl</guid>
+    </item>
+    <item>
+      <title>Packaging for Linux/Mac</title>
+      <link>http://www.admb-project.org/developers/packaging</link>
+      <description></description>
+      <pubDate>2013-01-12T00:35:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/packaging</guid>
+    </item>
+    <item>
+      <title>MCMC</title>
+      <link>http://www.admb-project.org/developers/mcmc</link>
+      <description>Ongoing development towards MCMC improvements</description>
+      <pubDate>2013-09-11T16:45:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/mcmc</guid>
+    </item>
+    <item>
+      <title>Source Code Directory Tree </title>
+      <link>http://www.admb-project.org/developers/source-tree</link>
+      <description></description>
+      <pubDate>2013-09-23T19:35:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/source-tree</guid>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/ctl/pella2" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/ctl/pella2/atom.xml"/>
+  <title type="html">pella2</title>
+  <subtitle>Same model as the above pella, but uses new overloaded init_bounded_number() that now accepts vector argument</subtitle>
+  <updated>2014-01-18T01:30:51-08:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/pella2"/>
+  <id>urn:syndication:716506cb6b524642bbf489358fb361b9</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>pella2.ctl</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/pella2/pella2.ctl/view"/>
+      <link rel="enclosure" length="99" href="http://www.admb-project.org/developers/ctl/pella2/pella2.ctl/@@download/file/%spella2.ctl" type="application/octet-stream"/>
+      <id>urn:syndication:23e9cb3ab4eb4c229ab253868e7bcce1</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:40:35-08:00</published>
+
+      <updated>2014-01-18T01:40:35-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>pella2.dat</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/pella2/pella2.dat/view"/>
+      <link rel="enclosure" length="944" href="http://www.admb-project.org/developers/ctl/pella2/pella2.dat/@@download/file/%spella2.dat" type="chemical/x-mopac-input"/>
+      <id>urn:syndication:1ef99034477c4f6abdf98fdb8859663d</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:43:27-08:00</published>
+
+      <updated>2014-01-18T01:43:27-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>pella2.pin</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/pella2/pella2.pin/view"/>
+      <link rel="enclosure" length="74" href="http://www.admb-project.org/developers/ctl/pella2/pella2.pin/@@download/file/%spella2.pin" type="application/octet-stream"/>
+      <id>urn:syndication:c6ff26ffa3c54ab49faf1997691b5a63</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:44:28-08:00</published>
+
+      <updated>2014-01-18T01:44:28-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>pella2.tpl</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/ctl/pella2/pella2.tpl/view"/>
+      <link rel="enclosure" length="4990" href="http://www.admb-project.org/developers/ctl/pella2/pella2.tpl/@@download/file/%spella2.tpl" type="application/octet-stream"/>
+      <id>urn:syndication:0d7dce57feff4d7bbeda9ee11acbae7f</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2014-01-18T01:45:01-08:00</published>
+
+      <updated>2014-01-18T01:45:01-08:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

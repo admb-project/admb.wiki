@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Contribute Documentation</title>
+    <link>http://www.admb-project.org/developers/contribute-documentation</link>
+    <description>How to contribute documentation, including guidelines for improving the function reference guide</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>Documenting ADMB Functions and Classes</title>
+      <link>http://www.admb-project.org/developers/contribute-documentation/documenting-admb-code</link>
+      <description>Guidelines for using Doxygen to create documentation for ADMB functions and classes. 
+
+Also known as the application programming interface (API), or more simply the dox.</description>
+      <pubDate>2011-06-24T01:00:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/contribute-documentation/documenting-admb-code</guid>
+    </item>
+    <item>
+      <title>Functions</title>
+      <link>http://www.admb-project.org/developers/contribute-documentation/functions</link>
+      <description>Tools to see which functions need to be documented</description>
+      <pubDate>2011-06-24T01:55:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/contribute-documentation/functions</guid>
+    </item>
+    <item>
+      <title>Plone</title>
+      <link>http://www.admb-project.org/developers/contribute-documentation/plone</link>
+      <description>How to use Plone</description>
+      <pubDate>2010-06-18T10:40:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/contribute-documentation/plone</guid>
+    </item>
+    <item>
+      <title>FAQ</title>
+      <link>http://www.admb-project.org/developers/contribute-documentation/faq</link>
+      <description>Tools to maintain the FAQ page</description>
+      <pubDate>2010-07-03T09:25:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/contribute-documentation/faq</guid>
+    </item>
+    <item>
+      <title>Buildbot and Google Code</title>
+      <link>http://www.admb-project.org/developers/contribute-documentation/buildbot-google</link>
+      <description></description>
+      <pubDate>2009-04-28T01:45:00Z</pubDate>
+      <guid>http://www.admb-project.org/developers/contribute-documentation/buildbot-google</guid>
+    </item>
+  </channel>
+</rss>

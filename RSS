@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/RSS">
+  <title>Developers</title>
+  <link>http://www.admb-project.org/developers</link>
+  <description>Please contact developers@admb-project.org if you are interested in actively participating in development of ADMB.</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/github"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/tmb"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/windows"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/parallel"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/developers-mailing-list"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/packages"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/beer-points"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/coding-standards"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/release-procedure"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/benchmarks"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/contribute-documentation"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/dll"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/core-team"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/ctl"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/packaging"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/mcmc"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/source-tree"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/github">
+    <title>Source repository on GitHub</title>
+    <link>http://www.admb-project.org/developers/github</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2015-07-13T21:09:20Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/tmb">
+    <title>TMB</title>
+    <link>http://www.admb-project.org/developers/tmb</link>
+    <description>Files related to Template Model Builder (TMB)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-05-28T21:16:08Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/windows">
+    <title>Windows</title>
+    <link>http://www.admb-project.org/developers/windows</link>
+    <description>Building ADMB from source on Windows - Development area</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-11-29T19:42:51Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/parallel">
+    <title>Parallel</title>
+    <link>http://www.admb-project.org/developers/parallel</link>
+    <description>Ongoing development towards parallel capability in ADMB</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-06-15T12:43:33Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/developers-mailing-list">
+    <title>Developers Mailing List</title>
+    <link>http://www.admb-project.org/developers/developers-mailing-list</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-02-20T20:20:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/packages">
+    <title>Creating Custom Libraries</title>
+    <link>http://www.admb-project.org/developers/packages</link>
+    <description>User-contributed packages containing ADMB functions</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2010-06-18T12:05:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop">
+    <title>Developers' Workshops</title>
+    <link>http://www.admb-project.org/developers/workshop</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-01-12T00:20:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/beer-points">
+    <title>ADMB Beer Points</title>
+    <link>http://www.admb-project.org/developers/beer-points</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2012-04-16T21:50:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/coding-standards">
+    <title>ADMB Coding Standards</title>
+    <link>http://www.admb-project.org/developers/coding-standards</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2012-02-02T21:10:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/release-procedure">
+    <title>ADMB Release Procedure </title>
+    <link>http://www.admb-project.org/developers/release-procedure</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2012-04-03T22:25:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/benchmarks">
+    <title>Benchmarks</title>
+    <link>http://www.admb-project.org/developers/benchmarks</link>
+    <description>Performance of different compilers and optimization software</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2010-06-17T03:15:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/contribute-documentation">
+    <title>Contribute Documentation</title>
+    <link>http://www.admb-project.org/developers/contribute-documentation</link>
+    <description>How to contribute documentation, including guidelines for improving the function reference guide</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2010-06-18T10:20:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/dll">
+    <title>DLL Compilation</title>
+    <link>http://www.admb-project.org/developers/dll</link>
+    <description>Ongoing effort to make DLL compilation a standard option in ADMB (Aaron, Allan, Arni, Chris, Iago, Laurie, Matthew, Weihai)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2012-03-26T13:40:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/core-team">
+    <title>ADMB Core Team</title>
+    <link>http://www.admb-project.org/developers/core-team</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2012-04-06T13:35:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/ctl">
+    <title>Control Files</title>
+    <link>http://www.admb-project.org/developers/ctl</link>
+    <description>Documentation of the LUP vector, an improvement in ADMB (rev1509, 2014-01-15) that makes it easier to specify parameter bounds and phases in 'control files'.</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-01-18T09:25:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/packaging">
+    <title>Packaging for Linux/Mac</title>
+    <link>http://www.admb-project.org/developers/packaging</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-01-12T00:35:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/mcmc">
+    <title>MCMC</title>
+    <link>http://www.admb-project.org/developers/mcmc</link>
+    <description>Ongoing development towards MCMC improvements</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-11T16:45:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/source-tree">
+    <title>Source Code Directory Tree </title>
+    <link>http://www.admb-project.org/developers/source-tree</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T19:35:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

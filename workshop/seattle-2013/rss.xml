@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Seattle, 2013</title>
+    <link>http://www.admb-project.org/developers/workshop/seattle-2013</link>
+    <description>ADMB Developers' Workshop, UW, 4-7 Jun 2013</description>
+    
+    <language>en</language>
+    <copyright></copyright>
+    <generator>Plone</generator>
+    <item>
+      <title>Workshop Agenda</title>
+      <link>http://www.admb-project.org/developers/workshop/seattle-2013/June2013workshopagenda.pdf/view</link>
+      <description></description>
+      <pubDate>2013-05-31T04:33:03Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/seattle-2013/June2013workshopagenda.pdf/view</guid>
+    </item>
+    <item>
+      <title>BBQ photos</title>
+      <link>http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos</link>
+      <description></description>
+      <pubDate>2013-06-06T17:53:14Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos</guid>
+    </item>
+    <item>
+      <title>Hotel and transportation options</title>
+      <link>http://www.admb-project.org/developers/workshop/seattle-2013/hotel-and-transportation-options/view</link>
+      <description></description>
+      <pubDate>2013-04-29T19:49:49Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/seattle-2013/hotel-and-transportation-options/view</guid>
+    </item>
+    <item>
+      <title>Workshop report</title>
+      <link>http://www.admb-project.org/developers/workshop/seattle-2013/workshop-report/view</link>
+      <description>The report of the 4th developers workshop (North American edition)</description>
+      <pubDate>2013-08-07T00:27:40Z</pubDate>
+      <guid>http://www.admb-project.org/developers/workshop/seattle-2013/workshop-report/view</guid>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example/RSS">
+  <title>DLL compilation for VS with an R access example</title>
+  <link>http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example</link>
+  <description>DLL compilation for the Windows VS compiler is now working.  Enter the following command at the command line in the directory in which you save these files: admb - d simple.  Open the R gui in the same directory and issue this command: source("simple.r"). Then look at the ouput object: xx</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example/simple.tpl/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example/simple.r/view"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example/simple.tpl/view">
+    <title>simple.tpl</title>
+    <link>http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example/simple.tpl/view</link>
+    <description>A very simple example of a TPL used to create a DLL.</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-05-22T21:08:08Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example/simple.r/view">
+    <title>simple.r</title>
+    <link>http://www.admb-project.org/developers/dll/dll-compilation-for-vs-with-an-r-access-example/simple.r/view</link>
+    <description>A simple R script used to access the objects inside a DLL created from simple.tpl</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-05-22T21:09:11Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

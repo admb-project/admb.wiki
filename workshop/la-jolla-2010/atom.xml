@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/workshop/la-jolla-2010" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/atom.xml"/>
+  <title type="html">La Jolla, 2010</title>
+  <subtitle>ADMB Developers' Workshop, IATTC, 29-31 Mar 2010</subtitle>
+  <updated>2013-05-12T06:45:01-07:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010"/>
+  <id>urn:syndication:8ef9c265-b079-4f2c-aebc-ca65a48851c9</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>John Sibert</name>
+    <email>sibert@hawaii.edu</email>
+  </author>
+
+  
+    <entry>
+      <title>ADMB Meeting report</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMeetingReportv3.pdf/view"/>
+      <link rel="enclosure" length="1433394" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMeetingReportv3.pdf/@@download/file/%sADMBMeetingReportv3.pdf" type="application/pdf"/>
+      <id>urn:syndication:9ff8480e-e4fc-45b8-bcc6-b5911776c368</id>
+      <summary>Final version of meeting report.  Enjoy, fonts and all (maybe...)</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:52-08:00</published>
+
+      <updated>2013-01-11T15:49:52-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Draft Meeting Agenda</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMarchMeetingAgenda-rev3.doc/view"/>
+      <link rel="enclosure" length="28160" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBMarchMeetingAgenda-rev3.doc/@@download/file/%sADMBMarchMeetingAgenda-rev3.doc" type="application/msword"/>
+      <id>urn:syndication:666ea487-655a-421f-8568-89101e8d3682</id>
+      <summary></summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Interfacing R and ADMB</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/InterfacingADMBwithR.pdf/view"/>
+      <link rel="enclosure" length="109161" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/InterfacingADMBwithR.pdf/@@download/file/%sInterfacingADMBwithR.pdf" type="application/pdf"/>
+      <id>urn:syndication:587d4203-cf5d-4e44-a9b8-145872700c25</id>
+      <summary>A short summary of existing projects and interfaces</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>ADMB Development Priorities</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMB-development-priorities-rev3.pdf/view"/>
+      <link rel="enclosure" length="60658" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMB-development-priorities-rev3.pdf/@@download/file/%sADMB-development-priorities-rev3.pdf" type="application/pdf"/>
+      <id>urn:syndication:3948eb84-5490-4983-b8b2-f810335b3c31</id>
+      <summary>Report of ad hoc Group on Future ADMB Developments
+Present: Dave Fournier, John Sibert, Jim Ianelli and Mark Maunder
+Noumea, February 23, 2020.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Hybrid MCMC 1</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ham-mcmc.pdf/view"/>
+      <link rel="enclosure" length="753709" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ham-mcmc.pdf/@@download/file/%sham-mcmc.pdf" type="application/pdf"/>
+      <id>urn:syndication:4ebe1899-4c49-4475-b338-8189f8d99a6a</id>
+      <summary>"MCMC using Hamiltonian dynamics"  by Radford M. Neal, Dept. of Statistics and Dept. of Computer Science, University of Toronto.
+See http://www.cs.utoronto.ca/~radford/ham-mcmc.abstract.html"</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Hybrid MCMC 2</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/Hansen2002-HybridMCMC.pdf/view"/>
+      <link rel="enclosure" length="168950" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/Hansen2002-HybridMCMC.pdf/@@download/file/%sHansen2002-HybridMCMC.pdf" type="application/pdf"/>
+      <id>urn:syndication:0ee15cfb-77ab-4684-af5d-622e9a5749d7</id>
+      <summary>"Use of probability gradients in hybrid MCMC and a new convergence test"  by
+Kenneth M. Hanson, Los Alamos National Laboratory. See 
+http://public.lanl.gov/kmh/publications/</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Weekly website usage: admb-project.org</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/admb-project.org-1.pdf/view"/>
+      <link rel="enclosure" length="102986" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/admb-project.org-1.pdf/@@download/file/%s--admb-project.org-)-1.pdf" type="application/pdf"/>
+      <id>urn:syndication:65588a00-ea11-4125-99e6-262c4e5df054</id>
+      <summary>From google analytics</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Annual website usage: admb-project.org</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/Analytics_admb-project.org_20090325-20100325.pdf/view"/>
+      <link rel="enclosure" length="137545" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/Analytics_admb-project.org_20090325-20100325.pdf/@@download/file/%sAnalytics_admb-project.org_20090325-20100325.pdf" type="application/pdf"/>
+      <id>urn:syndication:3072a345-fd8b-4349-9957-99a97101c007</id>
+      <summary>From Google Analytics</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Weekly website usage: code google download and code repository site</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project.pdf/view"/>
+      <link rel="enclosure" length="90994" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project.pdf/@@download/file/%s--code.google.com-p-admb-project).pdf" type="application/pdf"/>
+      <id>urn:syndication:191c7a44-1ee1-48c1-8505-116c9f040aae</id>
+      <summary>From google analytics</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Annual website usage: code google download and code repository site</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project-_20090325-20100325.pdf/view"/>
+      <link rel="enclosure" length="133295" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/code.google.com-p-admb-project-_20090325-20100325.pdf/@@download/file/%s--code.google.com-p-admb-project-_20090325-20100325.pdf" type="application/pdf"/>
+      <id>urn:syndication:66dbf79b-dee4-483c-a393-9d9950bfabb0</id>
+      <summary>From Google Analytics</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>ADMB Getting Started Guide (draft)</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBGettingStartedGuide.pdf/view"/>
+      <link rel="enclosure" length="6808175" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/ADMBGettingStartedGuide.pdf/@@download/file/%sADMBGettingStartedGuide.pdf" type="application/pdf"/>
+      <id>urn:syndication:ae51f2e1-711e-4a4a-ad54-7cf09d2a0834</id>
+      <summary>Jim Regetz, Mark Schildhauer and colleagues at NCEAS have created a very nice introductory guide to ADMB. Jim is looking for feedback and some really good example applications that would attract ecologists to ADMB.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Statistical models for population reconstruction using age-at-harvest data</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/Gove_etal2002.pdf/view"/>
+      <link rel="enclosure" length="1548887" href="http://www.admb-project.org/developers/workshop/la-jolla-2010/Gove_etal2002.pdf/@@download/file/%sGove_etal2002.pdf" type="application/pdf"/>
+      <id>urn:syndication:396ed430-4273-4c69-8e7e-330ca87ef54a</id>
+      <summary>Gove et al 2002 Journal of Wildlife Managment 66(2):310-320. Is this a good example to attract ecologists to ADMB?</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-01-11T15:49:53-08:00</published>
+
+      <updated>2013-01-11T15:49:53-08:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

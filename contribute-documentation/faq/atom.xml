@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/contribute-documentation/faq" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/contribute-documentation/faq/atom.xml"/>
+  <title type="html">FAQ</title>
+  <subtitle>Tools to maintain the FAQ page</subtitle>
+  <updated>2012-03-26T05:05:17-07:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/faq"/>
+  <id>urn:syndication:9e4f6fe2-db5c-49be-8636-cdd4b18a68ee</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Ian Taylor</name>
+    <email>ian.taylor@noaa.gov</email>
+  </author>
+
+  
+    <entry>
+      <title>toc4faq.R</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/faq/toc4faq.R/view"/>
+      <link rel="enclosure" length="3482" href="http://www.admb-project.org/developers/contribute-documentation/faq/toc4faq.R/@@download/file/%stoc4faq.R" type="application/octet-stream"/>
+      <id>urn:syndication:8c40896b-2b83-4126-a532-10de8ebcf388</id>
+      <summary>An R function for creating an HTML table of contents for the FAQ page</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T05:04:50-07:00</published>
+
+      <updated>2012-03-26T05:04:50-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>FAQediting</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/contribute-documentation/faq/faqediting"/>
+      
+      <id>urn:syndication:02519910-6bf5-410c-b306-52308e8f0f5d</id>
+      <summary>Note on Editing the FAQ</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2010-07-03T02:25:04-07:00</published>
+
+      <updated>2012-03-26T05:07:51-07:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

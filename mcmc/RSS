@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/mcmc/RSS">
+  <title>MCMC</title>
+  <link>http://www.admb-project.org/developers/mcmc</link>
+  <description>Ongoing development towards MCMC improvements</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/mcmc/mcmc-guide-for-admb/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/mcmc/presentation-on-mcmc-options/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/mcmc/updating-the-mcmc-documentation"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/mcmc/mcmc-guide-for-admb/view">
+    <title>MCMC Guide for ADMB</title>
+    <link>http://www.admb-project.org/developers/mcmc/mcmc-guide-for-admb/view</link>
+    <description>The goal of this guide is to outline and describe the steps needed to conduct a Bayesian analysis in AD Model Builder. Included are general descriptions of Bayesian inference, priors, work flow and two built-in MCMC algorithms. We hope that the guide will enable users to take full advantage of the features of ADMB that are built in, but not yet well documented.</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-12-31T21:32:08Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/mcmc/presentation-on-mcmc-options/view">
+    <title>Presentation on MCMC options</title>
+    <link>http://www.admb-project.org/developers/mcmc/presentation-on-mcmc-options/view</link>
+    <description>Cole Monnahan, Jim Thorson, and Ian Taylor gave a talk (Feb-27-2013) detailing options for MCMC in ADMB, and when and how they should be used. Shows the mcrb and mcprobe algorithms, as well as demonstrating the MCMCMC and hybrid methods.</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-12T19:13:54Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/mcmc/updating-the-mcmc-documentation">
+    <title>Updating the MCMC documentation</title>
+    <link>http://www.admb-project.org/developers/mcmc/updating-the-mcmc-documentation</link>
+    <description>Ideas for improvements/clarifications for the existing documentation on MCMC methods.</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-11T22:35:00Z</dc:date>
+    <dc:type>Document</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

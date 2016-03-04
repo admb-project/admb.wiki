@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos/RSS">
+  <title>BBQ photos</title>
+  <link>http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos</link>
+  <description></description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos/IMAG2176.jpg/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos/all-images/view"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos/IMAG2176.jpg/view">
+    <title>IMAG2176.jpg</title>
+    <link>http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos/IMAG2176.jpg/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-06-06T17:40:45Z</dc:date>
+    <dc:type>Image</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos/all-images/view">
+    <title>all slackline images</title>
+    <link>http://www.admb-project.org/developers/workshop/seattle-2013/bbq-photos/all-images/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-06-06T17:52:37Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

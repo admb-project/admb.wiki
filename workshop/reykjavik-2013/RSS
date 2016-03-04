@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/RSS">
+  <title>Reykjavik, 2013</title>
+  <link>http://www.admb-project.org/developers/workshop/reykjavik-2013</link>
+  <description>ADMB Developers' Workshop, Hafro, 18-22 Sep 2013</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/splines.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/flyer.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/TMB.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/tmb-repo"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/5thDevelopersWorkshopReport.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/map"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/groups.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/plan.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/papers.zip/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/seminar-17.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/seminar-16.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/university-19.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/parallel.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/nceas-table"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/source-tree"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/github-admb"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/doxygen-github.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/html-manual"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/intro-to-admb"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/photo_album_v1.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/workshop/reykjavik-2013/Rcpp.pdf/view"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/splines.pdf/view">
+    <title>splines.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/splines.pdf/view</link>
+    <description>Splines with R and ADMB (Jan Jaap Poos)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-01-09T18:19:19Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/flyer.pdf/view">
+    <title>flyer.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/flyer.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-11T17:42:38Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/TMB.pdf/view">
+    <title>TMB.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/TMB.pdf/view</link>
+    <description>New AD software (Kasper Kristensen)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-06-20T13:40:48Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/tmb-repo">
+    <title>TMB repository</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/tmb-repo</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T19:45:00Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/5thDevelopersWorkshopReport.pdf/view">
+    <title>5thDevelopersWorkshopReport.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/5thDevelopersWorkshopReport.pdf/view</link>
+    <description>Workshop Report</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2014-06-23T11:21:46Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/map">
+    <title>Map of Reykjavik</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/map</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-10T22:33:48Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/groups.pdf/view">
+    <title>groups.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/groups.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T18:57:00Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/plan.pdf/view">
+    <title>plan.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/plan.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-18T23:04:39Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/papers.zip/view">
+    <title>papers.zip</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/papers.zip/view</link>
+    <description>Fournier et al. (2012) &amp; Bolker et al. (2013, incl. orange example)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-16T10:00:08Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/seminar-17.pdf/view">
+    <title>Lunchtime seminar (Tue 17 Sep)</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/seminar-17.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-13T17:26:28Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/seminar-16.pdf/view">
+    <title>Lunchtime seminar (Mon 16 Sep)</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/seminar-16.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-13T17:26:49Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/university-19.pdf/view">
+    <title>University of Iceland (Thu 19 Sep)</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/university-19.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-13T17:27:39Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/parallel.pdf/view">
+    <title>parallel.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/parallel.pdf/view</link>
+    <description>Parallel test results (Anders Nielsen)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T20:09:55Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/nceas-table">
+    <title>NCEAS benchmark table</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/nceas-table</link>
+    <description>Compiled and tabulated by Reykjavik workshop participants</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T19:40:00Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/source-tree">
+    <title>Source tree</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/source-tree</link>
+    <description>Overview of ADMB code structure (Arni Magnusson)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T19:45:00Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/github-admb">
+    <title>GitHub ADMB</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/github-admb</link>
+    <description>Experimental source repository for ADMB (Athol Whitten)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T19:50:00Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/doxygen-github.pdf/view">
+    <title>doxygen-github.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/doxygen-github.pdf/view</link>
+    <description>Doxygen/GitHub demo (Steve Martell)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T20:10:13Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/html-manual">
+    <title>ADMB manual in HTML</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/html-manual</link>
+    <description>Initial test, using htlatex (Aaron Greenberg)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-23T20:20:00Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/intro-to-admb">
+    <title>Intro to ADMB</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/intro-to-admb</link>
+    <description>One page intro to ADMB for new users (Arni Magnusson)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-09-24T18:50:00Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/photo_album_v1.pdf/view">
+    <title>photo_album_v1.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/photo_album_v1.pdf/view</link>
+    <description></description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-10-23T23:38:23Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/workshop/reykjavik-2013/Rcpp.pdf/view">
+    <title>Rcpp.pdf</title>
+    <link>http://www.admb-project.org/developers/workshop/reykjavik-2013/Rcpp.pdf/view</link>
+    <description>R package that can communicate with AUTODIF (Finlay Scott)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-10-26T11:37:57Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+
+</rdf:RDF>

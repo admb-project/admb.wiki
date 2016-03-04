@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet href="atom.css" type="text/css"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="http://www.admb-project.org/developers/benchmarks" xml:lang="en">
+  <link rel="self" href="http://www.admb-project.org/developers/benchmarks/atom.xml"/>
+  <title type="html">Benchmarks</title>
+  <subtitle>Performance of different compilers and optimization software</subtitle>
+  <updated>2013-02-23T06:10:21-08:00</updated>
+  <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/benchmarks"/>
+  <id>urn:syndication:574c0768-b46c-45f0-85aa-e09973880f62</id>
+  <logo>http://www.admb-project.org/logo.png</logo>
+  <icon>http://www.admb-project.org/favicon.ico</icon>
+  <generator uri="http://www.plone.org" version="1.0">plone</generator>
+  
+  <author>
+    <name>Arni Magnusson</name>
+    <email>arnima@hafro.is</email>
+  </author>
+
+  
+    <entry>
+      <title>Optimization software</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/benchmarks/optimization"/>
+      
+      <id>urn:syndication:257fef69-128a-4807-8f2d-d38c8b8b72af</id>
+      <summary>ADMB, R, BUGS, etc.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2013-03-01T09:45:00-08:00</published>
+
+      <updated>2013-09-21T09:52:21-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Compilers</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/benchmarks/compilers"/>
+      
+      <id>urn:syndication:6d0619aa-73ce-42f4-b2ec-651d5c3721fe</id>
+      <summary>GCC vs. Visual C++ vs. Borland (Windows vs. Linux, 32 bit vs. 64 bit)</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2008-12-17T10:30:00-08:00</published>
+
+      <updated>2012-03-26T05:01:04-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>ADMB memory test</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/benchmarks/ADMBmemoryTest.pdf/view"/>
+      <link rel="enclosure" length="3101214" href="http://www.admb-project.org/developers/benchmarks/ADMBmemoryTest.pdf/@@download/file/%sADMBmemoryTest.pdf" type="application/pdf"/>
+      <id>urn:syndication:7158ffbe-d19b-4485-a863-4dd2675b6ced</id>
+      <summary>Write-up of some tests conducted by Ian Taylor and Allan Hicks on memory use, run time, and temporary file sizes.
+
+For background, see "Compilers" page.</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2012-03-26T05:00:33-07:00</published>
+
+      <updated>2012-03-26T05:00:33-07:00</updated>
+
+
+    </entry>
+
+  
+  
+    <entry>
+      <title>Benchmark tools</title>
+      <link rel="alternate" type="text/html" href="http://www.admb-project.org/developers/benchmarks/benchmark-tools"/>
+      
+      <id>urn:syndication:a9dbfa16-5b78-41aa-8fa6-bae56dafcbb3</id>
+      <summary>R functions, Dos scripts</summary>
+      
+
+      <author>
+        <name></name>
+        
+      </author>
+
+      <published>2011-02-10T20:56:06-08:00</published>
+
+      <updated>2012-03-26T05:01:04-07:00</updated>
+
+
+    </entry>
+
+  
+
+</feed>

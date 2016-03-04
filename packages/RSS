@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/" xmlns="http://purl.org/rss/1.0/">
+
+
+
+<channel rdf:about="http://www.admb-project.org/developers/packages/RSS">
+  <title>Creating Custom Libraries</title>
+  <link>http://www.admb-project.org/developers/packages</link>
+  <description>User-contributed packages containing ADMB functions</description>
+  <image rdf:resource="http://www.admb-project.org/logo.png"/>
+
+  <items>
+    <rdf:Seq>
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/packages/dnorm"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/packages/example.cpp/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/packages/instructions.pdf/view"/>
+      
+      
+        <rdf:li rdf:resource="http://www.admb-project.org/developers/packages/current-package-development"/>
+      
+    </rdf:Seq>
+  </items>
+
+</channel>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/packages/dnorm">
+    <title>dnorm</title>
+    <link>http://www.admb-project.org/developers/packages/dnorm</link>
+    <description>Documented version of Steve Martell's example package containing potential license and API documentation</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2010-06-19T07:40:00Z</dc:date>
+    <dc:type>Folder</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/packages/example.cpp/view">
+    <title>Example</title>
+    <link>http://www.admb-project.org/developers/packages/example.cpp/view</link>
+    <description>From Steve Martell's article</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-01-21T19:36:25Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/packages/instructions.pdf/view">
+    <title>Instructions</title>
+    <link>http://www.admb-project.org/developers/packages/instructions.pdf/view</link>
+    <description>Creating custom libraries for use in ADMB (Steve Martell 2009)</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2013-01-21T19:36:25Z</dc:date>
+    <dc:type>File</dc:type>
+  </item>
+
+
+  <item rdf:about="http://www.admb-project.org/developers/packages/current-package-development">
+    <title>Current package development</title>
+    <link>http://www.admb-project.org/developers/packages/current-package-development</link>
+    <description>ecolib, qfclib, statslib</description>
+    
+    <dc:publisher>No publisher</dc:publisher>
+    <dc:creator></dc:creator>
+    <dc:rights></dc:rights>
+    <dc:date>2012-03-13T23:30:25Z</dc:date>
+    <dc:type>Link</dc:type>
+  </item>
+
+
+
+</rdf:RDF>
