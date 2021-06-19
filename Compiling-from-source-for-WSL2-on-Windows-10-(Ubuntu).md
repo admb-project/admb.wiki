@@ -10,7 +10,7 @@ export ADMB_HOME=~/admb/build/admb
 export PATH=$ADMB_HOME/bin:$PATH
 ```
 
-3. The admb, adlink, and adcomp files have Windows line endings which need to be removed. There are several ways to do this, here is how in Emacs. They are located in `~/admb/scripts/admb`
+3. The `admb`, `adlink`, and `adcomp` files have Windows line endings which need to be removed. There are several ways to do this, here is how in Emacs. They are located in `~/admb/scripts/admb`
 ```
   a. Open each file in Emacs
   b. Press Ctrl-x RET r
