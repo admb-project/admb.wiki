@@ -21,4 +21,10 @@ export PATH=$ADMB_HOME/bin:$PATH
   g. Make sure you did all three files
 ```
 
+4. Navigate to `~/admb` and run `make`. It will fail near the end due to the contrib library file not being found
+
+5. Create a symbolic link for the `contrib` library. Navigate to `~/admb/build/admb/lib`
+```
+ln -s libadmb-contrib-x86_64-linux-g++9.a libadmb-contrib.a
+```
 
