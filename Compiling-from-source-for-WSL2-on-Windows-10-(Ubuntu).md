@@ -12,7 +12,14 @@ export ADMB_HOME=~/admb/build/admb
 export PATH=$ADMB_HOME/bin:$PATH
 ```
 
-3. The `admb`, `adlink`, and `adcomp` files have Windows line endings which need to be removed. There are several ways to do this, here is how in Emacs. They are located in `~/admb/scripts/admb`
+3. The `sedflex` files need semicolons at the end of all their lines. Open all three of them and make the edits.
+```
+~/admb/src/df1b2-separable/sedflex
+~/admb/src/nh99/sedflex
+~/admb/tests/xml/sedflex
+```
+
+4. The `admb`, `adlink`, and `adcomp` files have Windows line endings which need to be removed. There are several ways to do this, here is how in Emacs. They are located in `~/admb/scripts/admb`
 ```
   a. Open each file in Emacs
   b. Press Ctrl-x RET r
@@ -23,9 +30,9 @@ export PATH=$ADMB_HOME/bin:$PATH
   g. Make sure you did all three files
 ```
 
-4. Navigate to `~/admb` and run `make`. It will fail near the end due to the contrib library file not being found
+5. Navigate to `~/admb` and run `make`. It will fail near the end due to the contrib library file not being found
 
-5. Create a symbolic link for the `contrib` library. Navigate to `~/admb/build/admb/lib`
+6. Create a symbolic link for the `contrib` library. Navigate to `~/admb/build/admb/lib`
 ```
 ln -s libadmb-contrib-x86_64-linux-g++9.a libadmb-contrib.a
 ```
