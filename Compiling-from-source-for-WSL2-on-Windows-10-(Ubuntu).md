@@ -1,4 +1,4 @@
-** Tested on Jun 19, 2021 at commit f5bbd3f4**
+** Tested on Jun 19, 2021 on commit f5bbd3f4**
 
 You can compile from source on Ubuntu WSL2 with modifications.
 
