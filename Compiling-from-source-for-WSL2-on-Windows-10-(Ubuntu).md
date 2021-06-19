@@ -37,3 +37,5 @@ export PATH=$ADMB_HOME/bin:$PATH
 ln -s libadmb-contrib-x86_64-linux-g++9.a libadmb-contrib.a
 ```
 
+7. Run `make` again and it should succeed
+
