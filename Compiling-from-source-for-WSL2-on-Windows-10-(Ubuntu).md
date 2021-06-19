@@ -1,6 +1,6 @@
 ** Tested on Jun 19, 2021 on commit f5bbd3f4**
 
-You can compile from source on Ubuntu WSL2 with modifications.
+You can compile from source on Ubuntu WSL2 with modifications. If there are any errors during the `make`, run `make clean` before trying to run `make` again.
 
 1. In the terminal , in your home directory `~`, clone the source:
 ```
@@ -30,12 +30,12 @@ export PATH=$ADMB_HOME/bin:$PATH
   g. Make sure you did all three files
 ```
 
-5. Navigate to `~/admb` and run `make`. It will fail near the end due to the contrib library file not being found
+5. Navigate to `~/admb` and run `make -j 8`. It will fail near the end due to the contrib library file not being found
 
 6. Create a symbolic link for the `contrib` library. Navigate to `~/admb/build/admb/lib`
 ```
 ln -s libadmb-contrib-x86_64-linux-g++9.a libadmb-contrib.a
 ```
 
-7. Run `make` again and it should succeed
+7. Run `make -j 8` again and it should succeed
 
