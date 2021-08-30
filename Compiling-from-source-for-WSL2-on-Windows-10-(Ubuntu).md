@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 
 cd ~
@@ -36,3 +37,4 @@ ln -s libadmb-contrib-x86_64-linux-g++9.a libadmb-contrib.a || true
 ln -s libadmb-contribo-x86_64-linux-g++9.a libadmb-contribo.a || true
 
 cd $cwd
+```
