@@ -3,9 +3,20 @@ Run this bash script in Ubuntu terminal from Windows 10. It will download the la
 ```
 #!/bin/bash
 
+# Download ADMB from GitHub and build from source
+# Also build the ad2csv utility which allows you to convert ADMB binary files to CSV files
+
+# Make sure to add the following to your ~/.bashrc file before running this script
+# export ADMB_HOME=~/admb/build/admb
+# export ADMB_AD2CSV=~/admb/contrib/ad2csv
+# export PATH=$ADMB_AD2CSV:$ADMB_HOME/bin:$HOME:$PATH
+
+cwd=$(pwd)
+
 cd ~
 git clone https://github.com/admb-project/admb
 cd admb
+admb_dir=$(pwd)
 
 # Add semicolons to the end of all lines in all sedflex files,
 # and then remove ^M's which were added by the adding of semicolons step
@@ -29,7 +40,6 @@ make -j 8
 ln -s build/admb/bin/admb admb || true
 
 # Contrib libraries need to be renamed, use symbolic links instead
-cwd=$(pwd)
 cd build/admb/lib
 
 ln -s libadmb-x86_64-linux-g++9.a libadmb.a || true
@@ -37,6 +47,12 @@ ln -s libadmbo-x86_64-linux-g++9.a libadmbo.a || true
 
 ln -s libadmb-contrib-x86_64-linux-g++9.a libadmb-contrib.a || true
 ln -s libadmb-contribo-x86_64-linux-g++9.a libadmb-contribo.a || true
+
+cd $admb_dir
+
+# Now, build ad2csv
+cd contrib/ad2csv
+make
 
 cd $cwd
 ```
