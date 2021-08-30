@@ -29,12 +29,14 @@ sed -i 's/\r//' src/nh99/sedflex
 sed -i '/[^;] *$/s/$/;/' tests/xml/sedflex
 sed -i 's/\r//' tests/xml/sedflex
 
-# Remove ^M's from admb, adcomp, and adlink script
+# Remove ^M's from admb, adcomp, and adlink scripts
 sed -i 's/\r//' scripts/admb/adcomp
 sed -i 's/\r//' scripts/admb/adlink
 sed -i 's/\r//' scripts/admb/admb
 
-make -j 8
+num_cpus=`cat /proc/cpuinfo | grep processor | wc -l`
+num_cpus_minus1=$((num_cpus-1))
+make -j $num_cpus_minus1
 
 # This link is required for the examples to build
 ln -s build/admb/bin/admb admb || true
