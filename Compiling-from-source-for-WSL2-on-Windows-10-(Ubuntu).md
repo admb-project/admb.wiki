@@ -1,20 +1,50 @@
 Run this bash script in Ubuntu terminal from Windows 10. It will download the latest source, and install ADMB from source.
 
+```./install_admb -d```
+
 ```
 #!/bin/bash
 
-# Download ADMB from GitHub and build from source
-# Also build the ad2csv utility which allows you to convert ADMB binary files to CSV files
+# https://stackoverflow.com/questions/192249/how-do-i-parse-command-line-arguments-in-bash
+POSITIONAL=()
+while [[ $# -gt 0 ]]; do
+  key="$1"
 
-# Make sure to add the following to your ~/.bashrc file before running this script
-# export ADMB_HOME=~/admb/build/admb
-# export ADMB_AD2CSV=~/admb/contrib/ad2csv
-# export PATH=$ADMB_AD2CSV:$ADMB_HOME/bin:$HOME:$PATH
+  case $key in
+    -h|--help)
+      echo "Install ADMB from source. Also builds the ad2csv utility which allows you to convert ADMB binary files to CSV files."
+      echo
+      echo "Add the following to your ~/.bashrc file before running this script:"
+      echo "export ADMB_HOME=~/admb/build/admb"
+      echo "export ADMB_AD2CSV=~/admb/contrib/ad2csv"
+      echo "export PATH=$ADMB_AD2CSV:$ADMB_HOME/bin:$HOME:$PATH"
+      echo
+      echo "Syntax: install_admb [-d|h]"
+      echo "Options:"
+      echo "  -d, --download     Download the source from GitHub first, then build."
+      echo "  -h, --help         Print this help."
+      shift
+      exit
+      ;;
+    -d|--download)
+      DOWNLOAD=1
+      shift
+      ;;
+  esac
+done
+
+set -- "${POSITIONAL[@]}" # restore positional parameters
 
 cwd=$(pwd)
 
 cd ~
-git clone https://github.com/admb-project/admb
+
+if [[ -n "${DOWNLOAD}" ]]; then
+  rm -rf admb
+  echo "Removed ~/admb directory and all its contents."
+  git clone https://github.com/admb-project/admb
+fi
+
 cd admb
 admb_dir=$(pwd)
 
@@ -40,9 +70,9 @@ make -j $num_cpus_minus1
 
 # This link is required for the examples to build
 ln -s build/admb/bin/admb admb || true
-
+ll
 # Contrib libraries need to be renamed, use symbolic links instead
-cd build/admb/lib
+cd $admb_dir/build/admb/lib
 
 ln -s libadmb-x86_64-linux-g++9.a libadmb.a || true
 ln -s libadmbo-x86_64-linux-g++9.a libadmbo.a || true
