@@ -16,9 +16,9 @@ while [[ $# -gt 0 ]]; do
       echo "Install ADMB from source. Also builds the ad2csv utility which allows you to convert ADMB binary files to CSV files."
       echo
       echo "Add the following to your ~/.bashrc file before running this script:"
-      echo "export ADMB_HOME=~/admb/build/admb"
-      echo "export ADMB_AD2CSV=~/admb/contrib/ad2csv"
-      echo "export PATH=$ADMB_AD2CSV:$ADMB_HOME/bin:$HOME:$PATH"
+      echo 'export ADMB_HOME=~/admb/build/admb'
+      echo 'export ADMB_AD2CSV=~/admb/contrib/ad2csv'
+      echo 'export PATH=$ADMB_AD2CSV:$ADMB_HOME/bin:$HOME:$PATH'
       echo
       echo "Syntax: install_admb [-d|h]"
       echo "Options:"
