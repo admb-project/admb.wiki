@@ -1,5 +1,6 @@
 Run this bash script in Ubuntu terminal from Windows 10. It will download the latest source, and install ADMB from source.
 
+To run, type:
 ```./install_admb -d```
 
 ```
