@@ -78,11 +78,11 @@ ll
 # Contrib libraries need to be renamed, use symbolic links instead
 cd $admb_dir/build/admb/lib
 
-ln -s libadmb-x86_64-linux-g++9.a libadmb.a || true
-ln -s libadmbo-x86_64-linux-g++9.a libadmbo.a || true
+ln -s libadmb-x86_64-linux-g++11.a libadmb.a || true
+ln -s libadmbo-x86_64-linux-g++11.a libadmbo.a || true
 
-ln -s libadmb-contrib-x86_64-linux-g++9.a libadmb-contrib.a || true
-ln -s libadmb-contribo-x86_64-linux-g++9.a libadmb-contribo.a || true
+ln -s libadmb-contrib-x86_64-linux-g++11.a libadmb-contrib.a || true
+ln -s libadmb-contribo-x86_64-linux-g++11.a libadmb-contribo.a || true
 
 cd $admb_dir
 
